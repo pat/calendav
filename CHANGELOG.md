@@ -1,5 +1,12 @@
 ## Unreleased
 
+## 0.7.0 - 2026-11-29
+
+* Memoise expensive parsing logic for events and todos (François Ferrandis #17)
+* Fix multi_json use in test suite (François Ferrandis #18)
+* Drop support for Ruby versions prior to v3.2.
+* Added a policy banning AI/LLM contributions.
+
 ## 0.6.0 - 2026-04-12
 
 * Add `current-user-privilege-set` support (Antoine Girard #15)
